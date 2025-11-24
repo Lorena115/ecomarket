@@ -1,0 +1,151 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f9f4;
+}
+
+/* HEADER */
+.header {
+    background: #2f855a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+.header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+.header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* BIENVENIDA */
+.bienvenida {
+    text-align: center;
+    padding: 20px 40px;
+}
+.bienvenida h2 {
+    color: #2f855a;
+}
+
+/* CONTENEDORES */
+.contenedor-opciones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.icon-card {
+    font-size: 55px;
+    color: #2f855a;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #2f855a;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-sec {
+    background: #276749;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.login-wrapper{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: #f8f9fa;
+}
+
+.login-card{
+    width: 100%;
+    max-width: 420px;
+    border: none;
+    border-radius: 15px;
+    padding: 30px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.login-title{
+    color: #2f855a;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.btn-eco{
+    background-color: #2f855a;
+    color: #fff;
+    font-weight: 600;
+}
+.btn-eco:hover{
+    background-color: #276749;
+    color: #fff;
+}
+
+.input-icon{
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2f855a;
+}
+
+.input-with-icon{
+    padding-left: 38px !important;
+}
+
+/* Fondo suave */
+.registro-fondo {
+    background: #f3f7f4;
+}
+
+/* Sombreado suave */
+.card {
+    border-radius: 20px;
+}
+
+/* Ajustes generales */
+.form-control, .form-select {
+    border-radius: 10px;
+}
